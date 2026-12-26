@@ -1,0 +1,6 @@
+#docker-demo/.dockerignore
+*.class
+target/
+.git/
+.idea/
+.vscode/

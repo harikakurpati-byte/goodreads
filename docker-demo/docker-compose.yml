@@ -1,0 +1,18 @@
+# docker-demo/docker-compose.yml
+services:
+  backend:
+    build: ./backend
+    environment:
+      APP_ENV: development
+    volumes:
+      - starts_data:/app/data
+ 
+  frontend:
+    build: ./frontend
+    environment:
+      API_URL: http://backend:8080
+    depends_on:
+      - backend
+ 
+volumes:
+  starts_data:
