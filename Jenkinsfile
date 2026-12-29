@@ -1,5 +1,5 @@
 pipeline{
-    agent any{
+    agent any
         environment{
             DOCKER_ID = 'harika456'
             BACKEND = "${DOCKER_ID}/goodreads-backend"
@@ -28,5 +28,4 @@ pipeline{
                 }
             }
         }
-    }
 }
